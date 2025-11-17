@@ -1,0 +1,7 @@
+{
+  "name": "Consejero Nexus: AI Relationship Counselor",
+  "description": "An AI-powered virtual counselor, specializing in constructive advice for relationships (couples, family, siblings). It facilitates mutual understanding and offers practical communication strategies through real-time voice conversations.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
